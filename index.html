@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Don Omar | The King of Reggaeton</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #f2f2f2;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+            url(" file:///C:/Users/Dell/Desktop/PAGINA%20WEB%20DON%20OMAR/fondo.jpg") center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            color: #e10600;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #111;
+            padding: 15px 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #e10600;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h2 {
+            color: #e10600;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        .bio p,
+        .contacto p {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+		
+.banner img {
+    width: 100%;      
+    height: 400px;    
+    object-fit: cover; 
+    display: block;
+}
+
+        .discografia,
+        .exitos,
+        .colaboraciones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+		.especial {
+    margin: 0 auto;
+}
+		img {
+    width: 600px;   
+    height: 450px;
+	display: block;
+    margin: auto;
+		}
+		.imagen-bio img {
+    width: 600px;   
+    height: 450px;   
+			text-align: center;
+}
+		
+
+        .card {
+            background: #111;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .multimedia iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .redes {
+            text-align: center;
+        }
+
+        .redes a {
+            margin: 10px;
+            font-size: 1.2rem;
+            color: #e10600;
+            text-decoration: none;
+        }
+
+        .redes a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+		
+		.video {
+    background: #000;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 800px;
+    margin: auto;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#biografia">Biografía</a></li>
+            <li><a href="#discografia">Discografía</a></li>
+            <li><a href="#exitos">Éxitos</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- INICIO -->
+    <header id="inicio">
+        <h1>DON OMAR</h1>
+        <p>The King of Reggaeton</p>
+    </header>
+
+    <!-- BIOGRAFÍA -->
+    <section id="biografia" class="bio">
+        <h2>Biografía</h2>
+        <p>
+            William Omar Landrón Rivera, conocido artísticamente como Don Omar, nació el
+            10 de febrero de 1978 en Puerto Rico. Es uno de los máximos exponentes del
+            reguetón y una figura clave en la internacionalización del género.
+            Su estilo se caracteriza por letras fuertes, ritmos urbanos y una identidad
+            única que marcó a generaciones.
+        </p>
+		<div class="banner">
+    <img src="bio.jpg" alt="Don Omar">
+</div>
+
+    </section>
+
+    <!-- DISCOGRAFÍA -->
+    <section id="discografia">
+        <h2>Discografía</h2>
+        <div class="discografia">
+            <div class="card">The Last Don (2003)</div>
+            <div class="card">King of Kings (2006)</div>
+            <div class="card">iDon (2009)</div>
+            <div class="card">Meet the Orphans (2010)</div>
+            <div class="card">MTO² (2012)</div>
+				 <div class="card especial">The Last Album (2019)</div>
+        </div>
+		<img src="disco.jpg" alt="Don Omar">
+
+    </section>
+
+    <!-- ÉXITOS -->
+    <section id="exitos">
+        <h2>Éxitos Musicales</h2>
+        <div class="exitos">
+            <div class="card">Dale Don Dale</div>
+            <div class="card">Danza Kuduro</div>
+            <div class="card">Pobre Diabla</div>
+            <div class="card">Salió el Sol</div>
+            <div class="card">Virtual Diva</div>
+            <div class="card">Taboo</div>
+        </div>
+		<div class="imagen-bio">
+    <img src="exitos.jpg" alt="Don Omar en concierto">
+</div>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section id="multimedia" class="multimedia">
+        <h2>Multimedia</h2>
+      <div class="video">  <iframe 
+    width="100%" 
+    height="315" 
+    src="https://www.youtube.com/embed/7zp1TbLFPp8" 
+    title="Don Omar - Danza Kuduro (ft. Lucenzo)"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+		</div>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p>
+            Para contrataciones, prensa o colaboraciones, puedes contactar a través
+            de sus plataformas oficiales o redes sociales.
+        </p>
+
+        <div class="redes">
+            <a href="https://www.instagram.com/donomar?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Instagram</a>
+            <a href="https://youtube.com/@oficialdonomar?si=tKwLNldzIvE4zO-n" target="_blank">YouTube</a>
+           <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/33ScadVnbm2X8kkUqOkC6Z?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>Don Omar | Sitio Web Informativo</p>
+    </footer>
+
+</body>
+</html>
